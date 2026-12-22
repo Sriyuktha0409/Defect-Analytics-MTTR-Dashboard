@@ -1,0 +1,6 @@
+age_bucket,open_bugs,avg_age_days
+0-30 days,106,14.4
+31-90 days,116,57.8
+91-180 days,135,130.9
+181-365 days,217,275.5
+Over 365 days,594,783.6

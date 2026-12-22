@@ -1,0 +1,5 @@
+data/bugs.db
+data/raw_bug_reports.csv
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,7 @@
+severity,fixed_bugs,mttr_days,sla_target_days,sla_compliance_pct
+Critical,177,4.72,7,81.36
+Major,492,13.79,14,66.06
+Normal,1810,36.37,30,58.51
+Unspecified,7,49.66,30,57.14
+Minor,662,74.23,60,59.06
+Trivial,171,93.62,90,68.42

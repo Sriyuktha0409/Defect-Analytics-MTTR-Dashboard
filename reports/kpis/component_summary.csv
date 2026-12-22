@@ -1,0 +1,9 @@
+component,total_bugs,open_bugs,mttr_days,high_severity_bugs,high_severity_pct
+Core,1319,243,38.06,247,18.73
+UI,1164,243,44.1,227,19.5
+Networking,827,161,38.18,147,17.78
+Database,630,122,42.48,136,21.59
+Performance,613,104,42.01,136,22.19
+Build,591,124,46.27,100,16.92
+Security,470,95,43.9,108,22.98
+Docs,366,76,45.72,80,21.86

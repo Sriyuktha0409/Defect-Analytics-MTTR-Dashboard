@@ -1,0 +1,9 @@
+{
+  "rows_in": 6040,
+  "dropped_duplicate_ids": 40,
+  "dropped_missing_created_time": 5,
+  "dropped_closed_without_resolved_time": 0,
+  "dropped_resolved_before_created": 15,
+  "rows_out": 5980,
+  "snapshot_date": "2025-01-01"
+}
